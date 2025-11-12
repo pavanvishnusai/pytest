@@ -9,7 +9,8 @@ Get Started
 Install ``pytest``
 ----------------------------------------
 
-1. Run the following command in your command line:
+1. Run the following command in your terminal to install pytest:
+
 
 .. code-block:: bash
 
